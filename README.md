@@ -92,7 +92,7 @@ PCA projection of the texture descriptors and cluster centers. PCA is used only 
 
 ![Noise and blur](results/texture_classification/noise_blurr/comparison.png)
 
-The evaluation is limited to four source textures, a sigle DO/DT split and a fixed set of noise and blur parameters.
+The evaluation is limited to four source textures, a single DO/DT split and a fixed set of noise and blur parameters.
 
 More detailed results and discussions in French:
 
